@@ -1,5 +1,5 @@
 {% set name = "rio-tiler" %}
-{% set version = "9.2.1" %}
+{% set version = "9.6.0" %}
 
 
 
@@ -8,8 +8,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/rio_tiler-{{ version }}.tar.gz
-  sha256: daf3c8d91dc417be2660ca23c0e65d8a7ef1f49512699e726f1adda880c40945
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/rio_tiler-{{ version }}.tar.gz
+  sha256: 51540c135d118fe28bd1710bafcf4341890daeeddc02e62666ab643818ba6e42
 
 build:
   noarch: python
